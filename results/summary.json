@@ -1,0 +1,20 @@
+[
+  {
+    "Input width": "256 px",
+    "Pixel acc. (%)": 89.44,
+    "mIoU (%)": 54.45,
+    "Road IoU (%)": 85.7
+  },
+  {
+    "Input width": "512 px",
+    "Pixel acc. (%)": 91.91,
+    "mIoU (%)": 67.72,
+    "Road IoU (%)": 88.8
+  },
+  {
+    "Input width": "768 px",
+    "Pixel acc. (%)": 92.46,
+    "mIoU (%)": 71.59,
+    "Road IoU (%)": 90.04
+  }
+]

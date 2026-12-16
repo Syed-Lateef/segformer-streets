@@ -1,0 +1,722 @@
+[
+  {
+    "label": "256 px",
+    "metrics": [
+      89.44,
+      54.45,
+      85.7
+    ],
+    "title": "Scene masks",
+    "matrix": [
+      [
+        117048,
+        1076,
+        0,
+        0,
+        0,
+        5803,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        520,
+        84758,
+        66,
+        223,
+        468,
+        2726,
+        1,
+        408,
+        726,
+        323,
+        11,
+        0
+      ],
+      [
+        726,
+        1363,
+        58,
+        28,
+        75,
+        472,
+        6,
+        43,
+        69,
+        57,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        73234,
+        2856,
+        2,
+        0,
+        0,
+        6250,
+        62,
+        19,
+        0
+      ],
+      [
+        0,
+        524,
+        16,
+        2100,
+        18059,
+        70,
+        0,
+        298,
+        282,
+        898,
+        9,
+        0
+      ],
+      [
+        682,
+        6072,
+        31,
+        11,
+        2,
+        77086,
+        0,
+        0,
+        41,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2957,
+        160,
+        0,
+        0,
+        516,
+        363,
+        0,
+        12,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        220,
+        104,
+        0,
+        551,
+        4,
+        0,
+        1299,
+        57,
+        738,
+        0,
+        0
+      ],
+      [
+        66,
+        2976,
+        9,
+        663,
+        0,
+        1951,
+        0,
+        0,
+        57127,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2612,
+        0,
+        0,
+        51,
+        416,
+        0,
+        308,
+        0,
+        4380,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        36,
+        829,
+        0,
+        0,
+        88,
+        462,
+        540,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "x": [],
+    "y": [],
+    "examples": [
+      [
+        "Sky",
+        "IoU · 92.95%",
+        "117,048 overlapping pixels out of 125,921 in the union"
+      ],
+      [
+        "Building",
+        "IoU · 78.46%",
+        "84,758 overlapping pixels out of 108,030 in the union"
+      ],
+      [
+        "Pole",
+        "IoU · 1.77%",
+        "58 overlapping pixels out of 3,283 in the union"
+      ],
+      [
+        "Road",
+        "IoU · 85.70%",
+        "73,234 overlapping pixels out of 85,458 in the union"
+      ],
+      [
+        "Pavement",
+        "IoU · 68.68%",
+        "18,059 overlapping pixels out of 26,295 in the union"
+      ],
+      [
+        "Tree",
+        "IoU · 79.71%",
+        "77,086 overlapping pixels out of 96,714 in the union"
+      ],
+      [
+        "Sign",
+        "IoU · 9.00%",
+        "363 overlapping pixels out of 4,033 in the union"
+      ],
+      [
+        "Fence",
+        "IoU · 32.23%",
+        "1,299 overlapping pixels out of 4,030 in the union"
+      ],
+      [
+        "Car",
+        "IoU · 81.24%",
+        "57,127 overlapping pixels out of 70,317 in the union"
+      ],
+      [
+        "Person",
+        "IoU · 42.39%",
+        "4,380 overlapping pixels out of 10,332 in the union"
+      ],
+      [
+        "Cyclist",
+        "IoU · 26.85%",
+        "540 overlapping pixels out of 2,011 in the union"
+      ]
+    ],
+    "caption": "Three fixed CamVid views. Teal marks correct pixels, orange marks mistakes and black denotes ignored ground truth. The same Cityscapes weights serve all resolutions.",
+    "history": []
+  },
+  {
+    "label": "512 px",
+    "metrics": [
+      91.91,
+      67.72,
+      88.8
+    ],
+    "title": "Scene masks",
+    "matrix": [
+      [
+        115515,
+        620,
+        29,
+        0,
+        0,
+        7755,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        392,
+        85473,
+        143,
+        42,
+        230,
+        2297,
+        247,
+        607,
+        152,
+        321,
+        326,
+        0
+      ],
+      [
+        584,
+        1046,
+        599,
+        0,
+        57,
+        399,
+        22,
+        15,
+        29,
+        138,
+        8,
+        0
+      ],
+      [
+        0,
+        7,
+        12,
+        74485,
+        2244,
+        1,
+        0,
+        0,
+        5528,
+        0,
+        146,
+        0
+      ],
+      [
+        0,
+        914,
+        88,
+        1231,
+        18975,
+        56,
+        0,
+        182,
+        56,
+        635,
+        119,
+        0
+      ],
+      [
+        418,
+        2256,
+        272,
+        0,
+        0,
+        80839,
+        43,
+        33,
+        21,
+        40,
+        3,
+        0
+      ],
+      [
+        8,
+        792,
+        103,
+        0,
+        0,
+        213,
+        2889,
+        0,
+        7,
+        14,
+        0,
+        0
+      ],
+      [
+        0,
+        117,
+        998,
+        0,
+        501,
+        1,
+        0,
+        1125,
+        51,
+        180,
+        0,
+        0
+      ],
+      [
+        72,
+        2833,
+        3,
+        188,
+        0,
+        1331,
+        0,
+        1,
+        58364,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        900,
+        55,
+        0,
+        31,
+        231,
+        0,
+        402,
+        0,
+        5902,
+        253,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        131,
+        0,
+        0,
+        41,
+        1,
+        1787,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "x": [],
+    "y": [],
+    "examples": [
+      [
+        "Sky",
+        "IoU · 92.12%",
+        "115,515 overlapping pixels out of 125,401 in the union"
+      ],
+      [
+        "Building",
+        "IoU · 85.71%",
+        "85,473 overlapping pixels out of 99,720 in the union"
+      ],
+      [
+        "Pole",
+        "IoU · 13.02%",
+        "599 overlapping pixels out of 4,600 in the union"
+      ],
+      [
+        "Road",
+        "IoU · 88.80%",
+        "74,485 overlapping pixels out of 83,884 in the union"
+      ],
+      [
+        "Pavement",
+        "IoU · 74.94%",
+        "18,975 overlapping pixels out of 25,319 in the union"
+      ],
+      [
+        "Tree",
+        "IoU · 83.91%",
+        "80,839 overlapping pixels out of 96,340 in the union"
+      ],
+      [
+        "Sign",
+        "IoU · 66.47%",
+        "2,889 overlapping pixels out of 4,346 in the union"
+      ],
+      [
+        "Fence",
+        "IoU · 26.70%",
+        "1,125 overlapping pixels out of 4,213 in the union"
+      ],
+      [
+        "Car",
+        "IoU · 84.98%",
+        "58,364 overlapping pixels out of 68,677 in the union"
+      ],
+      [
+        "Person",
+        "IoU · 64.84%",
+        "5,902 overlapping pixels out of 9,103 in the union"
+      ],
+      [
+        "Cyclist",
+        "IoU · 63.37%",
+        "1,787 overlapping pixels out of 2,820 in the union"
+      ]
+    ],
+    "caption": "Three fixed CamVid views. Teal marks correct pixels, orange marks mistakes and black denotes ignored ground truth. The same Cityscapes weights serve all resolutions.",
+    "history": []
+  },
+  {
+    "label": "768 px",
+    "metrics": [
+      92.46,
+      71.59,
+      90.04
+    ],
+    "title": "Scene masks",
+    "matrix": [
+      [
+        115330,
+        517,
+        84,
+        0,
+        0,
+        7992,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        360,
+        85576,
+        297,
+        4,
+        180,
+        2206,
+        322,
+        517,
+        152,
+        371,
+        245,
+        0
+      ],
+      [
+        569,
+        795,
+        979,
+        0,
+        45,
+        344,
+        24,
+        14,
+        9,
+        118,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        74942,
+        1621,
+        1,
+        0,
+        3,
+        5768,
+        0,
+        88,
+        0
+      ],
+      [
+        0,
+        476,
+        173,
+        796,
+        19640,
+        88,
+        0,
+        348,
+        76,
+        543,
+        116,
+        0
+      ],
+      [
+        316,
+        2472,
+        246,
+        0,
+        0,
+        80825,
+        35,
+        0,
+        18,
+        11,
+        2,
+        0
+      ],
+      [
+        7,
+        280,
+        155,
+        0,
+        0,
+        199,
+        3370,
+        0,
+        6,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        829,
+        219,
+        0,
+        229,
+        8,
+        0,
+        1448,
+        37,
+        203,
+        0,
+        0
+      ],
+      [
+        77,
+        2590,
+        0,
+        9,
+        2,
+        1633,
+        0,
+        2,
+        58479,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        470,
+        143,
+        0,
+        44,
+        173,
+        0,
+        482,
+        0,
+        6230,
+        232,
+        0
+      ],
+      [
+        0,
+        13,
+        0,
+        2,
+        0,
+        143,
+        0,
+        0,
+        16,
+        2,
+        1789,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "x": [],
+    "y": [],
+    "examples": [
+      [
+        "Sky",
+        "IoU · 92.08%",
+        "115,330 overlapping pixels out of 125,256 in the union"
+      ],
+      [
+        "Building",
+        "IoU · 86.73%",
+        "85,576 overlapping pixels out of 98,672 in the union"
+      ],
+      [
+        "Pole",
+        "IoU · 23.23%",
+        "979 overlapping pixels out of 4,214 in the union"
+      ],
+      [
+        "Road",
+        "IoU · 90.04%",
+        "74,942 overlapping pixels out of 83,234 in the union"
+      ],
+      [
+        "Pavement",
+        "IoU · 80.57%",
+        "19,640 overlapping pixels out of 24,377 in the union"
+      ],
+      [
+        "Tree",
+        "IoU · 83.57%",
+        "80,825 overlapping pixels out of 96,712 in the union"
+      ],
+      [
+        "Sign",
+        "IoU · 76.40%",
+        "3,370 overlapping pixels out of 4,411 in the union"
+      ],
+      [
+        "Fence",
+        "IoU · 33.37%",
+        "1,448 overlapping pixels out of 4,339 in the union"
+      ],
+      [
+        "Car",
+        "IoU · 84.91%",
+        "58,479 overlapping pixels out of 68,874 in the union"
+      ],
+      [
+        "Person",
+        "IoU · 68.98%",
+        "6,230 overlapping pixels out of 9,031 in the union"
+      ],
+      [
+        "Cyclist",
+        "IoU · 67.56%",
+        "1,789 overlapping pixels out of 2,648 in the union"
+      ]
+    ],
+    "caption": "Three fixed CamVid views. Teal marks correct pixels, orange marks mistakes and black denotes ignored ground truth. The same Cityscapes weights serve all resolutions.",
+    "history": []
+  }
+]
